@@ -5,20 +5,15 @@ import { useMemo, useState } from "react";
 import Papa from "papaparse";
 import {
   Activity,
-  Aircraft,
   AlertTriangle,
-  ArrowRight,
   BadgeCheck,
   BarChart3,
-  Bell,
   CheckCircle2,
   ClipboardCheck,
-  Clock3,
   FileCheck2,
   FileText,
   Gauge,
   Inbox,
-  Landmark,
   LockKeyhole,
   MessageSquare,
   PackageCheck,
@@ -35,7 +30,7 @@ import { Badge, Card, EmptyState, Field, inputClass, textareaClass } from "@/com
 import { aircraftMakes } from "@/lib/mock-data";
 import type { Company, DocumentRecord, Listing, Rfq, RfqResponse, Role } from "@/lib/types";
 import { useAeroTraceStore } from "@/lib/use-aerotrace-store";
-import { cn, currency, dateShort, id } from "@/lib/utils";
+import { cn, currency, dateShort } from "@/lib/utils";
 
 const sellerRoutes = [
   ["/seller", "Overview"],

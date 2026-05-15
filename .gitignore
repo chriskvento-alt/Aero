@@ -6,5 +6,6 @@ node_modules
 coverage
 dist
 *.log
+*.tsbuildinfo
 supabase/.branches
 supabase/.temp
